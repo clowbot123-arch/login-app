@@ -1,0 +1,2 @@
+# Flask Login App Dependencies
+flask>=2.0.0
